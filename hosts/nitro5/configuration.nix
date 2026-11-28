@@ -160,7 +160,6 @@
     flaccheck
 
     noctalia
-    mpvpaper
     r2modman
     noctalia-greeter
     papirus-icon-theme
@@ -171,14 +170,10 @@
     nicotine-plus
     picard
     qbittorrent
-    jellyfin-desktop
-    #picard
 
     obsidian
-    #anki - experiencing build problems, use nix run instead
     nautilus
     foot
-    #google-chrome
     mpv
     proton-vpn
     keepassxc
@@ -190,8 +185,8 @@
     kdePackages.kdenlive
     vital
     krita
-    alcom
-    unityhub
+    #alcom
+    #unityhub
     bitwig-studio
     yabridge
     yabridgectl
