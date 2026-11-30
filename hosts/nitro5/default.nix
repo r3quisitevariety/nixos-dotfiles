@@ -1,6 +1,7 @@
 {...}: {
   imports = [
     ./configuration.nix
+    ../../modules/nixos/obsidian-fix.nix
     ../../modules/nixos/noctalia-greeter.nix
     ../../modules/nixos/vr.nix
     ../../modules/nixos/nvidia.nix
