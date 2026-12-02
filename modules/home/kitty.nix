@@ -4,7 +4,7 @@
 
     font = {
       name = "Maple Mono NF";
-      size = 11;
+      size = 12;
     };
 
     settings = {
