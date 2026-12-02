@@ -32,7 +32,7 @@
     };
 
     keybindings = {
-      "ctrl+shift+backspace" = "change_font_size all 11";
+      "ctrl+shift+backspace" = "change_font_size all 12";
       "ctrl+shift+minus" = "change_font_size all -0.5";
       "ctrl+shift+plus" = "change_font_size all +0.5";
     };
