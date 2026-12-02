@@ -15,6 +15,7 @@
           enable = true;
           path = "~/Documents/masterplan";
           type = "sendreceive";
+          maxConflicts = 0;
         };
         obsidian = {
           devices = ["pixel-8-pro" "nitro5"];
