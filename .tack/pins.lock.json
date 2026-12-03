@@ -3,15 +3,12 @@
     "bootvine": "git+https://codeberg.org/wvhulle/bootvine",
     "bunnypkgs": "github:bunny-systems/pkgs",
     "copyparty": "github:9001/copyparty",
-    "hermes-agent": "github:NousResearch/hermes-agent",
     "home-manager": "github:nix-community/home-manager",
     "incipit": "github:caelyreth/incipit",
     "musnix": "github:musnix/musnix",
-    "ncr": "github:greyxp1/ncr",
     "nix-index-database": "github:nix-community/nix-index-database",
     "nix-secrets": "github:unnamed-systems/nix-secrets",
     "nixcord": "github:4evy/nixcord",
-    "nixcu": "github:TotalyEnglizLitrate/nixcu",
     "nixpkgs": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst",
     "septabee": "github:Ap6661/septabee-flake",
     "sonora": "github:sonorahq/sonora",
@@ -43,14 +40,6 @@
     "lastModified": 1795481920,
     "public": true
   },
-  "hermes-agent": {
-    "type": "github",
-    "owner": "NousResearch",
-    "repo": "hermes-agent",
-    "rev": "105e8765863f23f837b19433c648de1208415f2f",
-    "narHash": "sha256-3x1e4574Y/JoczUg6s3ZqW3JUOu8UR6KBCHGZM9ZJa4=",
-    "lastModified": 1790879581
-  },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
@@ -76,15 +65,6 @@
     "rev": "2a830cdf3af81326770a3d18ac7c71976744eb8d",
     "narHash": "sha256-tKyoZKrtruqH8EfgKd4tf/HGZDiaKBCr94oGYPn0MLk=",
     "lastModified": 1793578097
-  },
-  "ncr": {
-    "type": "github",
-    "owner": "greyxp1",
-    "repo": "ncr",
-    "rev": "6802f5a0804a66dd9e0d9cf2fdec4979111b7e59",
-    "narHash": "sha256-1i5Z3d0k9/DLGXkzgqSe+3aY5U/2aOgQsZQkPvxuMQA=",
-    "lastModified": 1795465483,
-    "public": true
   },
   "nix-index-database": {
     "type": "github",
@@ -112,14 +92,6 @@
     "narHash": "sha256-tspVdmT/izudzrs10n3abbWiU1SUSEwV6v7Ud9UxcE0=",
     "lastModified": 1795871442,
     "public": true
-  },
-  "nixcu": {
-    "type": "github",
-    "owner": "TotalyEnglizLitrate",
-    "repo": "nixcu",
-    "rev": "5e355b1da7d247b7aab47dcfc74d5751c401e38b",
-    "narHash": "sha256-E8BtNuS9ye5GBJo+TXhdNjk9x7ZeemxFDnIKcW7+kWU=",
-    "lastModified": 1786177159
   },
   "nixpkgs": {
     "type": "tarball",

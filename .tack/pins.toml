@@ -41,12 +41,6 @@ url = "github:0xc000022070/zen-browser-flake"
 nixpkgs = "nixpkgs"
 home-manager = "home-manager"
 
-[inputs.ncr]
-url = "github:greyxp1/ncr"
-
-[inputs.nixcu]
-url = "github:TotalyEnglizLitrate/nixcu"
-
 [inputs.nixcord]
 url = "github:4evy/nixcord"
 
@@ -60,13 +54,6 @@ url = "github:unnamed-systems/nix-secrets"
 url = "github:9001/copyparty"
 
 [inputs.copyparty.follows]
-nixpkgs = "nixpkgs"
-
-[inputs.hermes-agent]
-url = "github:NousResearch/hermes-agent"
-frozen = true
-
-[inputs.hermes-agent.follows]
 nixpkgs = "nixpkgs"
 
 [inputs.bunnypkgs]
