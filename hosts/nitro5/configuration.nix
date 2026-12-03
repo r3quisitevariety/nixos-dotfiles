@@ -154,8 +154,8 @@
   environment.systemPackages = with pkgs; [
     jq
     #inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.nixcu.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.ncr.packages.${pkgs.stdenv.hostPlatform.system}.default
+    #inputs.nixcu.packages.${pkgs.stdenv.hostPlatform.system}.default
+    #inputs.ncr.packages.${pkgs.stdenv.hostPlatform.system}.default
     (inputs.incipit.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (_: {
       vendorHash = "sha256-RN5EnZ9+7hkbXuBwskT+QI3w0SpAIjcf1oIwJrJZMEw=";
     }))
