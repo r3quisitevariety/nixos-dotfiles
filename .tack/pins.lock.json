@@ -5,6 +5,7 @@
     "copyparty": "github:9001/copyparty",
     "hermes-agent": "github:NousResearch/hermes-agent",
     "home-manager": "github:nix-community/home-manager",
+    "incipit": "github:caelyreth/incipit",
     "musnix": "github:musnix/musnix",
     "ncr": "github:greyxp1/ncr",
     "nix-index-database": "github:nix-community/nix-index-database",
@@ -57,6 +58,15 @@
     "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
     "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
     "lastModified": 1795827905,
+    "public": true
+  },
+  "incipit": {
+    "type": "github",
+    "owner": "caelyreth",
+    "repo": "incipit",
+    "rev": "fbf35219a780ab69de1ef0202a7508322307e112",
+    "narHash": "sha256-imv3wOsbVqE5pHSEncsADo5v0CaR6+2f/mvvUqvlzP8=",
+    "lastModified": 1796271736,
     "public": true
   },
   "musnix": {
