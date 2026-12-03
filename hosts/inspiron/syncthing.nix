@@ -8,15 +8,6 @@
     overrideFolders = true;
     settings = {
       folders = {
-        masterplan = {
-          devices = ["pixel-8-pro" "nitro5"];
-          id = "mg7tu-y2qmx";
-          name = "inspiron";
-          enable = true;
-          path = "~/Documents/masterplan";
-          type = "sendreceive";
-          maxConflicts = 0;
-        };
         obsidian = {
           devices = ["pixel-8-pro" "nitro5"];
           id = "lmski-53ald";
@@ -39,6 +30,14 @@
           name = "inspiron";
           enable = true;
           path = "~/Pictures/wallpapers";
+          type = "sendreceive";
+        };
+        books = {
+          devices = ["pixel-8-pro" "nitro5"];
+          id = "bvvjd-y9sdg";
+          name = "inspiron";
+          enable = true;
+          path = "~/Documents/books";
           type = "sendreceive";
         };
       };

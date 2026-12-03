@@ -53,7 +53,7 @@
     cp = "cp -r";
     grep = "grep --color=auto";
     yay = "paru";
-    notes = "cd ~/Documents/masterplan && nvim";
+    notes = "cd ~/Documents/obsidian && nvim";
     upgrade = "nh os switch ~/nixos-dotfiles --update";
     less = "moor";
     ns = "nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --scheme history";

@@ -40,6 +40,14 @@
           path = "~/Pictures/wallpapers";
           type = "sendreceive";
         };
+        books = {
+          devices = ["pixel-8-pro" "inspiron"];
+          id = "bvvjd-y9sdg";
+          name = "nitro5";
+          enable = true;
+          path = "~/Documents/books";
+          type = "sendreceive";
+        };
       };
       # requires tailscale to be up
       devices = {
