@@ -28,6 +28,12 @@
     trusted-users = ["root" "@wheel"];
   };
 
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 7d";
+  };
+
   services.openssh = {
     enable = true;
     openFirewall = true;
@@ -80,7 +86,6 @@
   nixpkgs.config.allowUnfree = true;
 
   environment.systemPackages = with pkgs; [
-    inputs.nixcu.packages.${pkgs.stdenv.hostPlatform.system}.default
     neovim
     vim
   ];
@@ -139,7 +144,7 @@
   networking.firewall.allowedTCPPorts = [8384 4533];
 
   services.navidrome = {
-    enable = false;
+    enable = true;
     openFirewall = true;
     settings = {
       Address = "0.0.0.0";
