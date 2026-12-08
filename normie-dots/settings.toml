@@ -115,18 +115,12 @@ type = "dark_mode"
 type = "media"
 
 [desktop_widgets]
-enabled = false
 schema_version = 1
 widget_order = [
     "desktop-widget-0000000000000006",
     "desktop-widget-0000000000000008",
     "desktop-widget-0000000000000009",
-    "desktop-widget-000000000000000a",
-    "desktop-widget-000000000000000b",
-    "desktop-widget-000000000000000c",
-    "desktop-widget-000000000000000d",
-    "desktop-widget-000000000000000e",
-    "desktop-widget-000000000000000f"
+    "desktop-widget-000000000000000c"
 ]
 
     [desktop_widgets.grid]
@@ -183,39 +177,6 @@ widget_order = [
     rotation = 0.0
     type = "noctalia/timer:timer"
 
-    [desktop_widgets.widget.desktop-widget-000000000000000a]
-    box_height = 309.14401245117188
-    box_width = 350.18359375
-    cx = 621.361328125
-    cy = 483.87332153320312
-    output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "sticker"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000a.settings]
-        background = false
-        image_path = "/home/zx/Pictures/media/clippy.jpeg"
-        opacity = 1.0
-
-    [desktop_widgets.widget.desktop-widget-000000000000000b]
-    box_height = 75.669921875
-    box_width = 755.82421875
-    cx = 437.38870239257812
-    cy = 261.4111328125
-    output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "label"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000b.settings]
-        background = false
-        description = "i love my computer, all of my friends are inside it"
-        opacity = 1.0
-        title = ""
-
     [desktop_widgets.widget.desktop-widget-000000000000000c]
     box_height = 0.0
     box_width = 0.0
@@ -231,56 +192,6 @@ widget_order = [
         opacity = 1.0
         shadow = false
         title = ""
-
-    [desktop_widgets.widget.desktop-widget-000000000000000d]
-    box_height = 70.7734375
-    box_width = 479.1328125
-    cx = 399.94921875
-    cy = 758.2421875
-    enabled = false
-    output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "label"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000d.settings]
-        background = false
-        description = "motivation comes through action."
-        opacity = 1.0
-        title = ""
-
-    [desktop_widgets.widget.desktop-widget-000000000000000e]
-    box_height = 536.703125
-    box_width = 348.12255859375
-    cx = 1463.442626953125
-    cy = 735.83984375
-    output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "sticker"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000e.settings]
-        background = false
-        image_path = "/home/zx/Pictures/media/image.webp"
-        opacity = 1.0
-
-    [desktop_widgets.widget.desktop-widget-000000000000000f]
-    box_height = 346.46875
-    box_width = 558.01171875
-    cx = 1309.130859375
-    cy = 424.66015625
-    output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "sticker"
-
-        [desktop_widgets.widget.desktop-widget-000000000000000f.settings]
-        background = false
-        image_path = "/home/zx/Documents/masterplan/_system/attachments/vrc math.png"
-        opacity = 1.0
 
 [location]
 auto_locate = true
