@@ -1,4 +1,4 @@
-config_version = 16
+config_version = 20
 
 [audio]
 enable_sounds = false
@@ -10,7 +10,7 @@ enabled = true
 [bar.default]
 background_opacity = 0.74999998323619366
 center = [ "workspaces" ]
-end = [ "group:g3", "clipboard", "group:g4", "notifications", "volume", "brightness", "group:g5" ]
+end = [ "group:g3", "group:g4", "clipboard", "notifications", "volume", "brightness", "group:g5" ]
 margin_edge = 0
 margin_ends = 0
 radius = 0
@@ -115,8 +115,19 @@ type = "dark_mode"
 type = "media"
 
 [desktop_widgets]
+enabled = false
 schema_version = 1
-widget_order = [ "desktop-widget-0000000000000006", "desktop-widget-0000000000000008", "desktop-widget-0000000000000009" ]
+widget_order = [
+    "desktop-widget-0000000000000006",
+    "desktop-widget-0000000000000008",
+    "desktop-widget-0000000000000009",
+    "desktop-widget-000000000000000a",
+    "desktop-widget-000000000000000b",
+    "desktop-widget-000000000000000c",
+    "desktop-widget-000000000000000d",
+    "desktop-widget-000000000000000e",
+    "desktop-widget-000000000000000f"
+]
 
     [desktop_widgets.grid]
     cell_size = 16
@@ -172,6 +183,105 @@ widget_order = [ "desktop-widget-0000000000000006", "desktop-widget-000000000000
     rotation = 0.0
     type = "noctalia/timer:timer"
 
+    [desktop_widgets.widget.desktop-widget-000000000000000a]
+    box_height = 309.14401245117188
+    box_width = 350.18359375
+    cx = 621.361328125
+    cy = 483.87332153320312
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sticker"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000a.settings]
+        background = false
+        image_path = "/home/zx/Pictures/media/clippy.jpeg"
+        opacity = 1.0
+
+    [desktop_widgets.widget.desktop-widget-000000000000000b]
+    box_height = 75.669921875
+    box_width = 755.82421875
+    cx = 437.38870239257812
+    cy = 261.4111328125
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "label"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000b.settings]
+        background = false
+        description = "i love my computer, all of my friends are inside it"
+        opacity = 1.0
+        title = ""
+
+    [desktop_widgets.widget.desktop-widget-000000000000000c]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 540.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "label"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000c.settings]
+        opacity = 1.0
+        shadow = false
+        title = ""
+
+    [desktop_widgets.widget.desktop-widget-000000000000000d]
+    box_height = 70.7734375
+    box_width = 479.1328125
+    cx = 399.94921875
+    cy = 758.2421875
+    enabled = false
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "label"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000d.settings]
+        background = false
+        description = "motivation comes through action."
+        opacity = 1.0
+        title = ""
+
+    [desktop_widgets.widget.desktop-widget-000000000000000e]
+    box_height = 536.703125
+    box_width = 348.12255859375
+    cx = 1463.442626953125
+    cy = 735.83984375
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sticker"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000e.settings]
+        background = false
+        image_path = "/home/zx/Pictures/media/image.webp"
+        opacity = 1.0
+
+    [desktop_widgets.widget.desktop-widget-000000000000000f]
+    box_height = 346.46875
+    box_width = 558.01171875
+    cx = 1309.130859375
+    cy = 424.66015625
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sticker"
+
+        [desktop_widgets.widget.desktop-widget-000000000000000f.settings]
+        background = false
+        image_path = "/home/zx/Documents/masterplan/_system/attachments/vrc math.png"
+        opacity = 1.0
+
 [location]
 auto_locate = true
 
@@ -185,7 +295,8 @@ widget_order = [
     "lockscreen-login-box@WL-1",
     "lockscreen-login-box@HDMI-A-1",
     "lockscreen-login-box@eDP-1",
-    "lockscreen-widget-0000000000000001"
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-login-box@eDP-2"
 ]
 
     [lockscreen_widgets.grid]
@@ -216,6 +327,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -243,6 +356,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -265,6 +380,37 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "eDP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -322,17 +468,7 @@ links = [
 ]
 
 [plugins]
-enabled = [
-    "noctalia/screen_recorder",
-    "noctalia/kaomoji",
-    "noctalia/notes",
-    "nightwatch75/todo",
-    "avivbintangaringga/nix-monitor",
-    "thepunkoff/pomodoro",
-    "noctalia/timer",
-    "noctalia/mpvpaper",
-    "lowcache/dropkitty"
-]
+enabled = [ "noctalia/screen_recorder", "noctalia/kaomoji", "noctalia/notes", "nightwatch75/todo", "thepunkoff/pomodoro" ]
 
 [shell]
 app_icon_color = "on_surface"
@@ -362,7 +498,7 @@ time_format = "{:%-I:%M %p}"
 
 [theme]
 builtin = "Rosé Pine"
-community_palette = "Espresso Cream"
+community_palette = "Mizuki-Akiyama"
 custom_palette = "m3-content"
 mode = "dark"
 source = "community"
@@ -394,27 +530,24 @@ transition = [ "disc" ]
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/zx/Pictures/wallpapers/wallhaven-r29w2m.jpg"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
 
     [wallpaper.last]
-    path = "/home/zx/Pictures/wallpapers/wallhaven-r29w2m.jpg"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/zx/Pictures/wallpapers/wallhaven-r29w2m.jpg"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/zx/Pictures/wallpapers/wallhaven-je95gq_1920x1080.png"
 
-    [[wallpaper.favorite]]
-    community_palette = "Catppuccin Macchiato Lavender"
-    palette_source = "community"
+    [wallpaper.monitors.eDP-2]
     path = "/home/zx/Pictures/wallpapers/wallhaven-je95gq_1920x1080.png"
-    theme_mode = "dark"
 
     [[wallpaper.favorite]]
-    community_palette = "Catppuccin Macchiato Lavender"
+    community_palette = "Mizuki-Akiyama"
     palette_source = "community"
-    path = "/home/zx/Pictures/wallpapers/wallhaven-6lwz1w.jpg"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-je95gq_1920x1080.png"
     theme_mode = "dark"
 
     [[wallpaper.favorite]]
@@ -458,6 +591,39 @@ transition_on_startup = true
     palette_source = "community"
     path = "/home/zx/Pictures/wallpapers/t6v3djh.png"
     theme_mode = "light"
+
+    [[wallpaper.favorite]]
+    community_palette = "Catppuccin Macchiato Lavender"
+    palette_source = "community"
+    path = "/home/zx/Pictures/wallpapers/4562263244.png"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    builtin_palette = "Rosé Pine"
+    palette_source = "builtin"
+    path = "/home/zx/Pictures/wallpapers/image_preview.jpeg"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    path = "/home/zx/Pictures/wallpapers/wallhaven-jerqyw.jpg"
+
+    [[wallpaper.favorite]]
+    community_palette = "Cream"
+    palette_source = "community"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-vpywv3.jpg"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    community_palette = "Mizuki-Akiyama"
+    palette_source = "community"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-k8kr2d.jpg"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    community_palette = "Mizuki-Akiyama"
+    palette_source = "community"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
+    theme_mode = "dark"
 
 [weather]
 address = "Toronto, Canada"
@@ -509,9 +675,11 @@ capsule = true
 album_art_only = true
 artist_first = true
 hide_artist = true
+hide_when_idle = true
 hide_when_no_media = true
 max_length = 100
 min_length = 100
+rotate_album_art = true
 
 [widget.mpvpaper]
 type = "noctalia/mpvpaper:mpvpaper"
