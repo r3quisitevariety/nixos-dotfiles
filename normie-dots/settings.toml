@@ -115,6 +115,7 @@ type = "dark_mode"
 type = "media"
 
 [desktop_widgets]
+enabled = false
 schema_version = 1
 widget_order = [
     "desktop-widget-0000000000000006",
