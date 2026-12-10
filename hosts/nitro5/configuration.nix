@@ -191,6 +191,8 @@
     yabridge
     yabridgectl
     wine-staging
+
+    osu-lazer-bin
   ];
 
   programs.gpu-screen-recorder = {
