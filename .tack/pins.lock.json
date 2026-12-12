@@ -10,7 +10,6 @@
     "nixcord": "github:4evy/nixcord",
     "nixpkgs": "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst",
     "septabee": "github:Ap6661/septabee-flake",
-    "sonora": "github:sonorahq/sonora",
     "tack": "github:manic-systems/tack",
     "zen-browser": "github:0xc000022070/zen-browser-flake"
   },
@@ -86,10 +85,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2099.66c57d832198/nixexprs.tar.zst?lastModified=1797017673&rev=66c57d8321982360dbdfea29dc7815778ae28b97",
-    "rev": "66c57d8321982360dbdfea29dc7815778ae28b97",
-    "narHash": "sha256-Cx6EL0p+aPGVgahpO5NB3z3iPT21IitThob5I1HX4dc=",
-    "lastModified": 1797017673
+    "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2320.ff8c1669a92f/nixexprs.tar.zst?lastModified=1797089183&rev=ff8c1669a92f2e940794464130164ea73ed8c9a6",
+    "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
+    "narHash": "sha256-xnDxh/L4PLj+cYEfC4Otfi7O0VabGMHUmFxlcRqAgJc=",
+    "lastModified": 1797089183
   },
   "septabee": {
     "type": "github",
@@ -98,15 +97,6 @@
     "rev": "289217af0f82324ec824fd2427ce0a1946e3845e",
     "narHash": "sha256-V2YBdiay4+rOwJYx3D9HeR7Tnt8LWF6vB1uZYAhDu+0=",
     "lastModified": 1796835198,
-    "public": true
-  },
-  "sonora": {
-    "type": "github",
-    "owner": "sonorahq",
-    "repo": "sonora",
-    "rev": "3fa8fe6f5b4364865ba00cc5a47b816abf2c747e",
-    "narHash": "sha256-Fgg+943Wuf0YP62LspfWK8n53Mnz0uQnHX8XJ+/3EIY=",
-    "lastModified": 1796687127,
     "public": true
   },
   "tack": {

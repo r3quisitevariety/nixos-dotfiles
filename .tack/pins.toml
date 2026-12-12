@@ -66,10 +66,6 @@ url = "github:musnix/musnix"
 [inputs.musnix.follows]
 nixpkgs = "nixpkgs"
 
-[inputs.sonora]
-url = "github:sonorahq/sonora"
-frozen = "3fa8fe6f5b4364865ba00cc5a47b816abf2c747e"
-
 #[inputs.sonora.follows]
 #nixpkgs = "nixpkgs"
 
