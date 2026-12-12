@@ -16,7 +16,7 @@ margin_ends = 0
 radius = 0
 radius_bottom_left = 80
 radius_bottom_right = 80
-start = [ "clock", "group:g1", "nix-monitor", "recorder_2", "group:g2", "sysmon", "weather", "group:g6", "bar", "toggle" ]
+start = [ "clock", "group:g1", "recorder_2", "nix-monitor", "group:g2", "sysmon", "weather", "group:g6", "bar", "toggle" ]
 
     [[bar.default.capsule_group]]
     accordion = false
@@ -384,7 +384,7 @@ enabled = [ "noctalia/screen_recorder", "noctalia/kaomoji", "noctalia/notes", "n
 
 [shell]
 app_icon_color = "on_surface"
-avatar_path = "/home/zx/Pictures/misc/rin.jpg"
+avatar_path = "/home/zx/Desktop/rin.jpg"
 clipboard_confirm_clear_history = false
 font_family = "Noto Sans"
 niri_overview_type_to_launch_enabled = true
@@ -409,12 +409,12 @@ time_format = "{:%-I:%M %p}"
     alpha = 0.99999997764825821
 
 [theme]
-builtin = "Rosé Pine"
-community_palette = "Mizuki-Akiyama"
+builtin = "Noctalia"
+community_palette = "Cream"
 custom_palette = "m3-content"
 mode = "dark"
 source = "community"
-wallpaper_scheme = "faithful"
+wallpaper_scheme = "muted"
 
     [theme.templates]
     builtin_ids = [ "btop", "foot", "gtk3", "gtk4", "ghostty", "hyprland", "kcolorscheme", "kitty", "mango", "niri", "qt" ]
@@ -442,13 +442,13 @@ transition = [ "disc" ]
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-vpywv3.jpg"
 
     [wallpaper.last]
-    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-vpywv3.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-vpywv3.jpg"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/zx/Pictures/wallpapers/wallhaven-je95gq_1920x1080.png"
@@ -457,22 +457,10 @@ transition_on_startup = true
     path = "/home/zx/Pictures/wallpapers/wallhaven-je95gq_1920x1080.png"
 
     [[wallpaper.favorite]]
-    community_palette = "Mizuki-Akiyama"
-    palette_source = "community"
-    path = "/home/zx/Pictures/wallpapers/wallhaven-je95gq_1920x1080.png"
-    theme_mode = "dark"
-
-    [[wallpaper.favorite]]
     community_palette = "Catppuccin Macchiato Lavender"
     palette_source = "community"
     path = "/home/zx/Pictures/wallpapers/wallhaven_d69oll.jpg"
     theme_mode = "dark"
-
-    [[wallpaper.favorite]]
-    builtin_palette = "Rosé Pine"
-    palette_source = "builtin"
-    path = "/home/zx/Pictures/wallpapers/148678106_p0.jpg"
-    theme_mode = "light"
 
     [[wallpaper.favorite]]
     community_palette = "Catppuccin Macchiato Lavender"
@@ -517,9 +505,6 @@ transition_on_startup = true
     theme_mode = "dark"
 
     [[wallpaper.favorite]]
-    path = "/home/zx/Pictures/wallpapers/wallhaven-jerqyw.jpg"
-
-    [[wallpaper.favorite]]
     community_palette = "Cream"
     palette_source = "community"
     path = "/home/zx/Pictures/wallpapers/wallhaven-vpywv3.jpg"
@@ -528,14 +513,32 @@ transition_on_startup = true
     [[wallpaper.favorite]]
     community_palette = "Mizuki-Akiyama"
     palette_source = "community"
-    path = "/home/zx/Pictures/wallpapers/wallhaven-k8kr2d.jpg"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
     theme_mode = "dark"
 
     [[wallpaper.favorite]]
-    community_palette = "Mizuki-Akiyama"
-    palette_source = "community"
-    path = "/home/zx/Pictures/wallpapers/wallhaven-7jr8jv.png"
+    builtin_palette = "Noctalia"
+    palette_source = "builtin"
+    path = "/home/zx/Pictures/wallpapers/problematic-medias.png"
     theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    community_palette = "Catppuccin Macchiato Lavender"
+    palette_source = "community"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-je95gq_1920x1080.png"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    community_palette = "Espresso Cream"
+    palette_source = "community"
+    path = "/home/zx/Pictures/wallpapers/wallhaven-poygo9.png"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/zx/Pictures/wallpapers/meimei.jpeg"
+    theme_mode = "dark"
+    wallpaper_scheme = "muted"
 
 [weather]
 address = "Toronto, Canada"

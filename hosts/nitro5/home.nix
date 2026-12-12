@@ -16,9 +16,9 @@
     ../../modules/home/yt-music-dlp.nix
     ../../modules/home/kitty.nix
     ../../modules/nixos/fish/fish.nix
-    ../../modules/home/herdr.nix
-    ../../modules/home/zed.nix
-    ../../modules/home/doom-emacs.nix
+    #../../modules/home/herdr.nix
+    #../../modules/home/zed.nix
+    #../../modules/home/doom-emacs.nix
   ];
   programs.ssh = {
     enableDefaultConfig = false;

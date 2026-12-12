@@ -49,6 +49,7 @@ nixpkgs = "nixpkgs"
 
 [inputs.nix-secrets]
 url = "github:unnamed-systems/nix-secrets"
+frozen = "967083eef3f470a8588d7ae9823ffd201c7fb280"
 
 [inputs.copyparty]
 url = "github:9001/copyparty"
@@ -69,8 +70,8 @@ nixpkgs = "nixpkgs"
 url = "github:sonorahq/sonora"
 frozen = "3fa8fe6f5b4364865ba00cc5a47b816abf2c747e"
 
-[inputs.sonora.follows]
-nixpkgs = "nixpkgs"
+#[inputs.sonora.follows]
+#nixpkgs = "nixpkgs"
 
 [inputs.nix-index-database]
 url = "github:nix-community/nix-index-database"
@@ -80,9 +81,10 @@ nixpkgs = "nixpkgs"
 
 [inputs.tack]
 url = "github:manic-systems/tack"
+frozen = "9402a3b42d9638ab71c08a074e4755730ecb7a61"
 
-[inputs.tack.follows]
-nixpkgs = "nixpkgs"
+#[inputs.tack.follows]
+#nixpkgs = "nixpkgs"
 
 [inputs.septabee]
 url = "github:Ap6661/septabee-flake"

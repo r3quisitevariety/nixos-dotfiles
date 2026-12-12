@@ -157,7 +157,7 @@
     #inputs.nixcu.packages.${pkgs.stdenv.hostPlatform.system}.default
     #inputs.ncr.packages.${pkgs.stdenv.hostPlatform.system}.default
     bunnyfetch
-    flaccheck
+    #flaccheck
 
     noctalia
     r2modman
@@ -169,6 +169,7 @@
 
     nicotine-plus
     picard
+    lrcget
     qbittorrent
 
     obsidian
@@ -183,16 +184,14 @@
     kdePackages.qt6ct
 
     kdePackages.kdenlive
-    vital
+    #vital
     krita
     #alcom
     #unityhub
     bitwig-studio
-    yabridge
-    yabridgectl
-    wine-staging
-
-    osu-lazer-bin
+    #yabridge
+    #yabridgectl
+    #wine-staging
   ];
 
   programs.gpu-screen-recorder = {
