@@ -90,4 +90,4 @@ nixpkgs = "nixpkgs"
 
 [inputs.bootvine]
 url = "git+https://codeberg.org/wvhulle/bootvine"
-frozen = "c3011df9d1df0a1fb9c4bb75a8c009e9d09f533b"
+frozen = "35cfff6f77af4af4f3eed4501d0b4312512b4d43"
