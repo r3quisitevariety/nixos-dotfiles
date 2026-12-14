@@ -8,6 +8,21 @@
 }: {
   # my homelab config
 
+  # temporary fix for immich's ml (openexr) failing to build
+  nixpkgs.overlays = [
+    (final: prev: {
+      pythonPackagesExtensions =
+        prev.pythonPackagesExtensions
+        ++ [
+          (pyFinal: pyPrev: {
+            openexr = pyPrev.openexr.overridePythonAttrs (old: {
+              pypaBuildFlags = (old.pypaBuildFlags or []) ++ ["--skip-dependency-check"];
+            });
+          })
+        ];
+    })
+  ];
+
   users.users.${user} = {
     isNormalUser = true;
     description = user;
