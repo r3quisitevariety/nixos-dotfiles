@@ -20,6 +20,27 @@
       master = "age13ndha26pyk8jnhml5p7skurcxzwpf2zh3jj5lj2ru3n36dadhvhseat6cg";
     };
     secrets = {
+      copyparty-zx = {
+        recipients = ["master"];
+        owner = "copyparty";
+        group = "copyparty";
+        mode = "0400";
+      };
+
+      copyparty-smarties = {
+        recipients = ["master"];
+        owner = "copyparty";
+        group = "copyparty";
+        mode = "0400";
+      };
+
+      slskd = {
+        recipients = ["master"];
+        owner = "slskd";
+        group = "slskd";
+        mode = "0400";
+      };
+
       # recipients receive the age key to unlock their respective secrets
       ssh-key = {
         recipients = ["master"];
