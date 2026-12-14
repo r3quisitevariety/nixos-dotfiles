@@ -39,6 +39,8 @@
     inputs.bootvine.nixosModules.default
   ];
 
+  hardware.opentabletdriver.enable = true;
+
   services.bootvine.enable = true;
 
   programs.septabee = {
@@ -192,6 +194,7 @@
     #yabridge
     #yabridgectl
     #wine-staging
+    osu-lazer-bin
   ];
 
   programs.gpu-screen-recorder = {
